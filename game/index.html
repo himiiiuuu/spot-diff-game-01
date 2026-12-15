@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Miso Stole the Night — a spot-the-difference hunt</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="board" width="1280" height="720" tabindex="0"
+    aria-label="Miso Stole the Night. Two pictures side by side: tonight on the left, and what Miso the cat remembers on the right. Click a difference in either picture, or move the paw cursor with the arrow keys and press Enter."></canvas>
+  <p id="fallback">Miso the cat changed a few things in every picture.
+  Click each difference in either panel before the lanterns burn down.</p>
+</main>
+<!-- Classic scripts in load order, so the game also opens straight
+     from a file with no server and no network. -->
+<script src="src/scenes.js"></script>
+<script src="src/paint.js"></script>
+<script src="src/sound.js"></script>
+<script src="src/game.js"></script>
+</body>
+</html>
